@@ -46,7 +46,6 @@ GameStoreSystem/
 │   ├── GameStoreSystem.slnx
 │   └── Program.cs
 │
-├── GameStoreSystem.zip
 └── README.md
 ```
 
