@@ -2,23 +2,13 @@
 
 # 🎮 GameStoreSystem
 
-### A Desktop-Based Game Store Management System
+### Game Store Management System | C# · Windows Forms · SQL Server
 
-GameStoreSystem is a desktop application developed using **C# Windows Forms and Microsoft SQL Server**. It is designed to manage game store operations through a role-based interface for administrators and customers.
+A desktop-based Game Store Management System developed using **C#, Windows Forms, and Microsoft SQL Server**.
 
-The project demonstrates object-oriented programming, database management, authentication, and CRUD operations in a desktop application.
+The application is designed to manage game store operations through separate Admin and Customer interfaces, featuring authentication, database management, and CRUD operations.
 
-**C# · .NET Framework · Windows Forms · SQL Server**
-
----
-
-## Overview
-
-The Game Store Management System provides separate interfaces for administrators and customers.
-
-It was developed to demonstrate how a desktop application can interact with a relational database while maintaining structured application logic and role-based access.
-
-## Key Features
+## ✨ Key Features
 
 - **User Authentication** — Login and registration functionality.
 - **Role-Based Access** — Separate Admin and Customer interfaces.
@@ -29,56 +19,38 @@ It was developed to demonstrate how a desktop application can interact with a re
 - **Object-Oriented Design** — Organized application logic using classes and services.
 - **Relational Database Design** — Database structure designed with normalization principles.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | C# | Application development |
-| .NET Framework | Desktop application framework |
-| Windows Forms | Graphical user interface |
+| .NET Framework | Application framework |
+| Windows Forms | Desktop graphical interface |
 | Microsoft SQL Server | Database management |
 | SQL Server Management Studio | Database administration |
 | ADO.NET | Database connectivity |
 
-## Application Structure
-
-The project follows a layered organization to separate responsibilities.
-
-| Component | Responsibility |
-|---|---|
-| Forms | User interface and interaction |
-| Models | Application data structures |
-| Services | Business logic and authentication |
-| DatabaseHelper | Database connectivity and operations |
-
-Key components include authentication forms, database helper functionality, and service classes.
-
-## Project Architecture
-
-The application follows an object-oriented approach with separate responsibilities for interface handling, business logic, and database operations.
+## 🏗️ Project Structure
 
 ```text
 GameStoreSystem/
 │
-├── Forms/
-│   ├── LoginForm
-│   ├── RegisterForm
-│   ├── Admin
-│   └── Customer
+├── GameStoreSystem/
+│   ├── Data/
+│   ├── Forms/
+│   ├── Models/
+│   ├── Properties/
+│   ├── Services/
+│   ├── App.config
+│   ├── GameStoreSystem.csproj
+│   ├── GameStoreSystem.slnx
+│   └── Program.cs
 │
-├── Models/
-│
-├── Services/
-│   └── AuthService
-│
-├── DatabaseHelper
-│
+├── GameStoreSystem.zip
 └── README.md
 ```
 
-*The structure above illustrates the main architectural components; consult the source archive for the exact project directory structure.*
-
-## Getting Started
+## ⚙️ Getting Started
 
 ### Prerequisites
 
@@ -89,63 +61,77 @@ GameStoreSystem/
 
 ### Installation
 
-1. Clone this repository:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/Fahmid-Ahmed-Siam/GameStoreSystem.git
    ```
 
-2. Extract `GameStoreSystem-Source.zip` if you want to use the archived project.
+2. Navigate to the project directory:
 
-3. Open the `.sln` solution file in Visual Studio.
+   ```text
+   GameStoreSystem/GameStoreSystem/
+   ```
 
-4. Configure the SQL Server connection string according to your local database setup.
+3. Open `GameStoreSystem.slnx` in a compatible version of Visual Studio.
 
-5. If the project archive includes a database SQL script, execute it in SQL Server Management Studio to create the required database and tables.
+4. Configure the SQL Server connection string in `App.config`.
 
-6. Build and run the application from Visual Studio.
+5. Set up the database using the available files in the `Data` directory.
 
-**Note:** The database connection settings may need to be adjusted for your local SQL Server instance. No default login credentials are assumed.
+6. Build and run the application.
 
-## Learning Outcomes
+**Note:** Database configuration may need to be adjusted according to your local SQL Server instance.
+
+## 🧠 Technical Highlights
+
+- Windows desktop application development using C#.
+- Event-driven programming with Windows Forms.
+- Authentication and role-based application flows.
+- SQL Server database integration.
+- CRUD operations and relational database management.
+- Separation of application logic into models, forms, and services.
+- Object-oriented programming principles.
+
+## 📚 Learning Outcomes
 
 Through this project, I gained practical experience with:
 
-- Developing desktop applications using C# and Windows Forms.
-- Implementing authentication and role-based application flows.
+- Building database-driven desktop applications.
 - Connecting C# applications with SQL Server.
-- Performing database CRUD operations.
-- Applying object-oriented programming principles.
-- Organizing application logic into separate components.
-- Understanding relational database design and normalization.
+- Implementing authentication and role-based functionality.
+- Structuring applications using object-oriented principles.
+- Designing and managing relational databases.
+- Separating UI, business logic, and data-related responsibilities.
 
-## Project Archive
+## 📦 Source Code
 
-The complete project source is available in the repository as a ZIP archive.
+The repository includes:
 
-**[Download GameStoreSystem Source](./GameStoreSystem-Source.zip)**
+- The complete project source code in the `GameStoreSystem` directory.
+- A ZIP archive containing the project files.
 
-Extract the archive to access the project files and open the solution in Visual Studio.
+You can browse the source directly through GitHub or download the ZIP archive.
 
-## Future Improvements
+## 🔮 Future Improvements
 
-- Improve the user interface and overall user experience.
+- Improve the user interface and user experience.
 - Strengthen authentication and authorization.
-- Add additional game inventory and sales management functionality.
+- Add inventory and sales management functionality.
 - Improve database transaction handling.
-- Add reporting and analytics features.
-- Improve application testing and documentation.
+- Introduce reporting and analytics.
+- Expand application testing and documentation.
 
-## Author
+## 👨‍💻 Author
 
 **Syed Fahmid Ahmed Siam**
 
 Computer Science & Engineering Student
 
 - GitHub: [@Fahmid-Ahmed-Siam](https://github.com/Fahmid-Ahmed-Siam)
-- Project Repository: [GameStoreSystem](https://github.com/Fahmid-Ahmed-Siam/GameStoreSystem)
+- Repository: [GameStoreSystem](https://github.com/Fahmid-Ahmed-Siam/GameStoreSystem)
 
 ---
 
-*Developed as a C# desktop application project to explore database-driven software development and object-oriented programming.*
+*Developed as a C# desktop application project exploring database-driven software development and object-oriented programming.*
 
